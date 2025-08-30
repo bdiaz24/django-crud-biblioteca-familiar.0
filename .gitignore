@@ -1,0 +1,40 @@
+# Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+*.sqlite3
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+venv*/
+.env
+.env.db
+.env.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de IDE/Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de medios y estáticos (si los agregas después)
+media/
+staticfiles/
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+temp/
+tmp/
